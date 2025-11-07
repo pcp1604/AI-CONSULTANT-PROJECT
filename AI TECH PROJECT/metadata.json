@@ -1,0 +1,5 @@
+{
+  "name": "ManthanLabs (AI Consultant)",
+  "description": "An AI-powered business consulting assistant that generates a full 'Business Stack Report' based on user inputs. It provides recommendations on software, tech stack, team roles, vendors, costs, and a strategic roadmap.",
+  "requestFramePermissions": []
+}
